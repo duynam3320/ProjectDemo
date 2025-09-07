@@ -1,0 +1,28 @@
+# API Keys cho các dịch vụ môi trường
+# Copy file này thành .env và điền API keys thực tế
+
+# OpenWeatherMap API (miễn phí với giới hạn 1000 calls/day)
+# Đăng ký tại: https://openweathermap.org/api
+OPENWEATHER_API_KEY=your_openweather_api_key_here
+
+# OpenTopography API (miễn phí)
+# Đăng ký tại: https://opentopography.org/
+OPENTOPOGRAPHY_API_KEY=demo
+
+# Các API khác (tùy chọn)
+# WEATHER_API_KEY=your_weather_api_key
+# ELEVATION_API_KEY=your_elevation_api_key
+
+# Database configuration (nếu sử dụng)
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=fire_risk
+DB_USER=postgres
+DB_PASSWORD=your_password
+
+# Email configuration (nếu sử dụng alerts)
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+EMAIL_USER=your_email@gmail.com
+EMAIL_PASSWORD=your_app_password
+EMAIL_RECIPIENTS=admin@example.com,alert@example.com
